@@ -1,6 +1,5 @@
 Pulled from warhogs_.exe in the original Windows release.
 
-----
 ```
 DEST
 DEST
@@ -1902,4 +1901,660 @@ CompareStringW
 SetEnvironmentVariableA
 CallDLL
 wh32lib.dll
+```
+
+----
+
+Pulled from _d3d.dll in the original Windows release.
+
+```
+
+LC_TIME
+LC_NUMERIC
+LC_MONETARY
+LC_CTYPE
+LC_COLLATE
+LC_ALL
+1#QNAN
+1#INF
+1#IND
+1#SNAN
+frexp
+fmod
+_hypot
+_cabs
+ldexp
+modf
+fabs
+floor
+ceil
+sqrt
+atan2
+atan
+acos
+asin
+tanh
+cosh
+sinh
+log10
+united-states
+united-kingdom
+united states
+united kingdom
+turkey
+taiwan
+switzerland
+sweden
+spain
+south-korea
+south korea
+singapore
+russia
+pr-china
+pr china
+portugal
+poland
+norway
+new-zealand
+new zealand
+netherlands
+mexico
+korea
+japan
+italy
+ireland
+iceland
+hungary
+hong-kong
+hong kong
+holland
+greece
+great britain
+germany
+france
+finland
+england
+denmark
+china
+canada
+britain
+brazil
+belgium
+austria
+australia
+america
+turkish
+swiss
+swedish
+spanish-modern
+spanish-mexican
+spanish
+slovak
+russian
+portuguese-brazilian
+portuguese
+polish
+norwegian-nynorsk
+norwegian-bokmal
+norwegian
+korean
+japanese
+italian-swiss
+italian
+irish-english
+icelandic
+hungarian
+greek
+german-swiss
+german-austrian
+german
+french-swiss
+french-canadian
+french-belgian
+french
+finnish
+english-usa
+english-us
+english-uk
+english-nz
+english-ire
+english-can
+english-aus
+english-american
+english
+dutch-belgian
+dutch
+danish
+czech
+chinese-traditional
+chinese-singapore
+chinese-simplified
+chinese-hongkong
+chinese
+canadian
+belgian
+australian
+american-english
+american english
+american
+H:mm:ss
+dddd, MMMM dd, yyyy
+M/d/yy
+December
+November
+October
+September
+August
+July
+June
+April
+March
+February
+January
+Saturday
+Friday
+Thursday
+Wednesday
+Tuesday
+Monday
+Sunday
+SunMonTueWedThuFriSat
+JanFebMarAprMayJunJulAugSepOctNovDec
+_d3d.dll
+?afDrawGroundTile2d@@YAXXZ
+?afSetDDGlobals@@YAXPAUIDirectDrawSurface7@@0HHH@Z
+AddDisplayWindow
+Analyse
+Begin2D
+Begin3D
+ClearBackBuffer
+CopyToScreen
+DebugMode
+DisplayCurrentHole
+End2D
+End3D
+GetGolfFlags
+GetMainVariables
+GetView
+GetViewAngles
+GroundZ
+InitialiseGolfLibraryI
+LoadDirectDraw
+PlacePolyInWorld
+PowerDown
+PowerUp
+PreCloseDown
+PreInitialise
+ReleaseDD
+ResetDisplayWindows
+SelectDriverMode
+SetDisplayWindow
+SetGolfFlags
+SetGroundLightDirection
+SetLines
+SetView
+StaticViewMode
+Terminate
+UninitialiseGolfLibraryI
+UnloadDirectDraw
+afAdd2dPolyToSortList
+afAddAnimModelToSortList
+afAddLinesToSortList
+afAddObjectToSortList
+afAddSkyToSortList
+afAddTextToSortList
+afAddToGroundTextures
+afAddToGroundTextures2
+afAdjustMapHeights
+afAdjustMapTile
+afCreateObj2
+afD3dDeleteAllTextures
+afD3dUploadAllTextures
+afDeleteGroundTextures
+afDraw2dPolyIn3dWorld
+afDraw3dLine
+afDrawAnimModel
+afDrawObj
+afDrawText
+afForceTransparencyOff
+afGetActualTextureFormat
+afGetAnimModelBBox
+afGetDDHandles
+afGetFrameCount
+afGetFrameStep
+afGetKeyFrameList
+afGetMapHeight
+afGetModeNumber
+afGetPageFittedTim
+afGetViewRots
+afIfaceDeInit
+afIfaceInit
+afInitScanner
+afIsPointWatery
+afLoadAnimModels
+afLoadTims
+afOverwriteTPage
+afOverwriteTexture
+afReleaseAnimModels
+afResetZoom
+afRestoreTextureSurfaces
+afRotPtsInt
+afScaleObj
+afSetAmmoModelFlag
+afSetFog
+afSetGroundSubDiv
+afSetMap
+afSetMapFlag
+afSetObjPos
+afSetScannerSizeSmall
+afSetSky
+afSetWeatherValues
+afSetZoom
+afShearObj
+afStartSkyFade
+afTransformPoint
+afUploadGroundTextures
+doexit
+SetEngineLibraryPath
+GetSurfaceFormat
+SelectMode
+DoModeChange
+SetRenderState
+InitViewport
+NewSurfaces
+AttachScreenPalette
+NewD3DObject
+CreateMainExecuteBuffer
+DrawTexture
+EndD3D
+Analyse
+SetColourMasks
+BeginScene
+EndScene
+LoadScaledTextures
+LoadScaledTrees
+LoadGameTexturesI(D3D)
+LoadGamePalette
+GenerateBackdropTexture
+GenerateBackdropBlit
+DrawHorizon1
+SetGolfFlags
+LoadGameTexturesI(DD)
+PlaceSpriteInWorld
+DisplaySprite
+PlacePolyInWorld
+TransformExtraPolys
+SetLines
+SetFogging
+AnalyseWaterTexture
+AnalyseShadowTexture
+DrawPoly
+DrawMapPoly
+UpdateRain
+LoadExtraTextures
+InitialiseDisplayGolfers
+UninitialiseDisplayGolfers
+RemoveAnimationGroup
+CreateGolfer
+DestroyGolfer
+CreateModel
+TransformModels
+SetGolferPosition
+StartGolferAnimation
+GolferAnimationPlaying
+GetModelTextureSetInfo
+LoadModelTextureSet
+DestroyTextureSet
+GetEndOfClubOffset
+GetLowestHandOffset
+LoadAHole
+DisplayCurrentHoleView
+GetBuffer
+TryBuffer
+AddSquare
+DrawCourse
+MainWindowLoop
+CopyToScreen
+FFOpen
+FFSeek
+FFRead
+FFClose
+FFFileLength
+Load3DFXLibrary
+LoadDirectDraw
+Allocate3DFXTextureMemory
+LoadXTexture
+FindLibraryFunctions
+PowerDown
+PowerUp
+SelectDriverMode
+Optimize
+Analyse
+Lock3DFXBuffer
+OpenCompositeFile
+DrawModel
+DriverModeChange
+TestBed
+WaterGolfer
+StaticViewMode
+GrabD3DStuff
+Begin2D
+End2D
+LoadHorizon
+LoadATexture
+LoadTheTrees
+DrawXTexture
+HandleToSlot
+SetGolferFrame
+GenerateBend
+SelectViewPort
+Path too long
+Failed to read surface format
+Screen format NOT supported
+Failed to restore mode
+Failed to set normal co-op level
+Failed to create DD interface
+Failed to create DD2 interface
+Failed to create DD interfaceP
+Failed to create DD2 interfaceP
+Failed to create Direct3D interface
+Failed to create Execute Buffer
+Failed to lock Execute Buffer
+Failed to unlock Execute Buffer
+SetExecuteData failed
+BeginScene failed
+EndScene failed
+Execute failed
+Release Execute Buffer failed
+CreateViewport failed
+AddViewport Failed
+SetViewport Failed1
+SetViewport Failed2
+Failed to set Exclusive co-op Level
+Failed to set display mode
+Failed to Get Attached Surface
+Failed to Create Surface
+Failed to GetSurfaceDesc1
+Failed to lock back surface
+Failed to create Extra surface
+Failed to create Back surface
+Failed to GetSurfaceDesc2
+Failed to create clipper
+Failed to set HWnd
+Failed to set clipper
+Failed to get Primary Surface Desc
+Failed to create palette
+Failed to set palette on Back
+Failed to set palette on Primary
+HAL D3D: No vid mem for back surface
+Bit depth not supported
+Failed to get D3D Device
+Failed to create Main Execute Buffer
+Clipping Failure
+Vertex Overflow
+Execute Buffer Overflow
+Failed to GetCaps
+Failed to unlock Back Surface
+Unable to open course.drh (8-bit)
+Unable to open course.drh (16-bit)
+Failed to create surface in sys-mem1
+Failed to lock texture1
+Failed to unlock texture1
+Failed to create surface in sys-mem2
+Failed to lock texture2
+Failed to unlock texture2
+Failed to create tree texture
+Failed to lock tree
+Unable to open tree file
+Unable to unlock tree
+Unable to set tree colour key
+Failed to create material
+Failed to set material
+Failed to get handle
+Failed to load palette.pal
+Failed to open 16topal.map
+Failed to create horizon in sys-mem
+Background dimensions are wrong
+Failed to lock backdrop
+Failed to unlock backdrop
+Failed to create horizon surface
+Failed to read Horizon surface desc
+Failed to lock horizon
+Unable to load back2.bgd (8-bit)
+Unable to load back2.bgd (16-bit)
+Failed to unlock horizon
+Failed to colour fill top 1
+Failed to Blit horizon 1
+Failed to Blit horizon 2
+Failed to colour fill top 2
+Failed to colour fill top 3
+Failed to colour fill top 4
+Illegal look-ahead.Must be 1-6
+Unable to open course.drh (8-bit)
+Unable to open course.drh (16-bit)
+Failed to load texture (O.O.M 1)
+Failed to load texture (O.O.M 2)
+Unable to open DD tree file
+Unable to open plan file
+Too many sprites
+Too many polygons
+Illegal Sort Type
+Invalid number of sides
+Sort List Overflow 1
+Too many sort links 1
+Sort List Overflow 2
+Too many sort links 2
+Max number of vertices exceeded
+FogMax==FogMin invalid
+Water contains too many colours
+Shadow contains too many colours
+Too Many Points
+Unsupported Type
+Maximum of 4 points allowed
+Unable to load sprites.tex
+Too many sprites in sprites.tex
+Texture width must be 256
+Texture height exceeds 256
+Sprite page set wrongly
+Textures already loaded
+Animation doesn't exist
+Illegal Golfer
+Invalid golfer handler
+Filename too long
+Failed to open LYT file
+Too many textures
+FailX0
+FailX1
+FailX2
+FailX3
+FailY0
+FailY1
+FailY2
+FailY3
+Accessing Invalid animation
+Golfer doesn't exist
+Invalid Yaw
+Negative scale value
+Animation group doesn't exist
+Illegal direction
+Invalid frame rate
+Negative loop value
+Failed to open PRT file
+File params wrong in PRT file
+Block count mismatch
+Invalid Texture Number
+Failed to open texture file
+Mismatch when trying to load texture
+Invalid Texture Handle
+Failed to find object part
+Foot not centralized
+Failed to open hole map
+Failed to copy extra surface
+Failed to lock back surface 2
+Failed to unlock back surface 2
+Failed to copy extra surface 2
+No spare Mem-Slot
+Not enough memory for buffer
+Failed to find allocated block
+Sort buffer overflowed
+Failed to register
+Failed to create window
+Failed to open MDL file
+Failed to allocate Back Memory
+Failed to lock Primary surface
+Failed to unlock Primary surface
+Not enough buffer space
+Compressed file already opened
+NULL File Handle
+File not found
+File size exceeds buffer space
+Failed to load 8-bit pointer
+Failed to load 16-bit pointer
+Failed to lock horizon surface
+Failed to find DLL function
+Failed to load Glide2X.DLL
+Failed to load DDraw.DLL
+Failed to read hardware config
+Failed to set screen mode
+Holes MUST use exactly 96 textures
+Failed to load back2.bgd
+Background wrong size
+Failed to allocate 3DFX memory1
+Failed to allocate 3DFX memory2
+Failed to allocate 3DFX memory3
+Failed to allocate 3DFX memory4
+Failed to allocate 3DFX memory5
+Failed to allocate 3DFX memory6
+Failed to allocate memory
+Model Page depth >256
+Sort List Overflow 3
+Illegal Driver
+No Primary DD
+Primary Failure
+Failed to lock
+Changing composite with files open
+No free handles
+Block file not found
+File not found in block file
+Model sort list overflowed
+Failed to open offset file
+Wrong number of parameters in offset file
+Invalid Model Handle
+Model doesn't exist
+Invalid animation group
+Illegal animation number
+Illegal frame number
+NO DirectDraw hardware!!!!!
+Failed to create extra surface
+Failed to destroy extra surface
+Failed to create D3D object
+Failed to create D3DDevice
+Failed to create Viewport
+Failed to add Viewport
+Failed to set Viewport
+BeginScene failure
+EndScene failure
+Failed to set current view
+Failed to create system surface
+Failed to create AllocOnLoad surface
+Failed to load texture
+Failed to get IDirect3DTexture2 interface1
+Failed to get IDirect3DTexture2 interface2
+Failed to get Texture Handle
+Scene NOT begun
+Handle not found
+Negative Frame
+Negative Frame 2
+Illegal bend table
+Too many view ports
+
+Gremlin:
+ Signature: Golfd3d.dll Sr Oem
+Direct3D: %s, %s
+Direct3D: %s
+_D3D.DLL
+golfdata\
+DirectDrawEnumerateA
+DirectDrawCreate
+DDRAW.DLL
+DX Error: 0x%X
+Pigs
+DX Error: %X
+DX error: %X
+Terminate: <%s>
+ (Error Code: %d%03d)
+Abnormal Termination
+Terminating
+DirectDraw: %s
+DirectDraw
+_DD.DLL
+verbose.log
+ERROR: Problem allocating memory for file, %s
+Assertion Failed!
+Failed to find file: %s
+chars\british.mad
+chars\pig.hir
+Parachuting
+Hari Kiri
+Air strike
+Pick pocket
+Heal
+Lay Mine
+Idle Hot
+Idle Cold
+Drowning
+Dying #3
+Dying #2
+Dying #1
+Thinking
+Look back
+Salute
+Celebration #3
+Celebration #2
+Celebration #1
+Getting to feet
+Bouncing on B-Hind
+Flying through air/falling
+Sneeze
+Brushoff 3
+Brushoff 2
+Brushoff 1
+Cowering
+Looking gormless
+Looking around
+Lord Flash-Heart Pose
+Very Wounded
+Standing around cycle 2
+Standing around cycle 1
+Aiming Heavy weapon
+Aiming Machine gun
+Aiming Rifle
+Aiming Handgun
+Bayonet
+Sword / Knife
+Using Punch
+Using Grenade
+Getting out Sword / Knife
+Getting out Grenade
+Getting out Punch
+Getting out Heavy weapon
+Getting out Machine gun
+Getting out Rifle
+Getting out Handgun
+Scramble
+Jumping - End
+Jumping - Middle
+Jumping - Start
+Getting into Vehicles
+Swimming like Rick
+Swimming
+Turning on Spot
+Walk cycle (backwards)
+Run cycle (more wounded)
+Run cycle (wounded)
+Run cycle (normal)
+Chars\MCAP.MAD
+ERROR: Cannot fit tims. Not enough TPAGE space
+ERROR: Too many tims
+language\tims\nview00%d.bmp
 ```
