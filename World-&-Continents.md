@@ -2,43 +2,44 @@
 Saustralasia is the world's name in the default scenario. 
 
 ## Tutorial(s)
-- camp
+Saustralasia contains a tutorial map that teaches about weapon basics.
+- CAMP
 
 ## Continent(s)
 Saustralasia consists of 5 continents with 5 levels each. 
 You gain additional 5 PP after completing a continent.
 
 ### HOGSHEAD
-- estu
-- road
-- trench
-- devi
-- rumble
+- ESTU
+- ROAD
+- TRENCH
+- DEVI
+- RUMBLE
 
 ### SAUSTRALIA
-- zulus
-- twin
-- sniper
-- mashed
-- guns
+- ZULUS
+- TWIN
+- SNIPER
+- MASHED
+- GUNS
 
 ### TROTSVILLE
-- liberate
-- oasis
-- fjords
-- eyrie
-- bay
+- LIBERATE
+- OASIS
+- FJORDS
+- EYRIE
+- BAY
 
 ### BELLYPOLIS
-- medix
-- bridge
-- desval
-- snake
-- emplace
+- MEDIX
+- BRIDGE
+- DESVAL
+- SNAKE
+- EMPLACE
 
 ### ARASTRIA
-- supline
-- keep
-- tester
-- foot
-- final
+- SUPLINE
+- KEEP
+- TESTER
+- FOOT
+- FINAL
