@@ -21,7 +21,7 @@
 - Health: `100`
 
 ## TENT
-- Obsolete / Not Yet Implemented
+- Health: `25`
 
 ## AIRSHIP
 - Health: `1`
