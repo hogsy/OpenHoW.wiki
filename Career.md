@@ -79,26 +79,26 @@
 
 # Multiplayer
 ## PARATROOPER
-- Health: `0`
+- Health: `65`
 - Loadout: `CATTLE PROD, MACHINE GUN, BAZOOKA, 3 x JETPACK`
 
 ## PYROTECHNIC
-- Health: `0`
+- Health: `70`
 - Loadout: `TROTTER, PISTOL, 1 x FLAME THROWER, 3 x MORTAR, BAZOOKA`
 
 ## SNIPER
-- Health: `0`
+- Health: `70`
 - Loadout: `KNIFE, SNIPER RIFLE, 3 x POISON GAS, GRANADE LAUNCHER, HIDE`
 
 ## ENGINEER
-- Health: `0`
+- Health: `75`
 - Loadout: `TROTTER, SHOTGUN, 3 x SHRAPNEL GRANADE, GRANADE LAUNCHER, 3 x TNT`
 
 ## ORDERLY
-- Health: `0`
+- Health: `70`
 - Loadout: `KNIFE, RIFLE BURST, 3 x TRANQUILISER, GRANADE LAUNCHER, HEALING HANDS`
 
 ## GRENADIER
-- Health: `0`
+- Health: `60`
 - Loadout: `BAYONET, RIFLE, 3 x CLUSTER GRANADE, 5 x H-EXPL. GRENADE, GRANADE LAUNCHER`
 
