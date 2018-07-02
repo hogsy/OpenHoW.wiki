@@ -5,3 +5,8 @@ what is needed
 * custom maps?
 
 if terrain tile is hit, should we consider deformation? certain type types should ignore this (such as rock) but mud/grass etc should deform? Could introduce a crater decal too, would be very easy to implement
+
+----
+
+### Resources
+* [Neat video showing all the unused maps](https://www.youtube.com/watch?v=z-M-8YoOCUo)
