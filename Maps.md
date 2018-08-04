@@ -10,7 +10,7 @@ if terrain tile is hit, should we consider deformation? certain type types shoul
 
 ## Singleplayer 
 ### Saustralasia
-Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
+Idx | File | Name | Sky (PC) | Sky (PSX) | Weather
 --- | ---- | ---- | ----------- | ------------ | -------
 0 | CAMP | BOOT CAMP | COLDSKY | COLD1 | SNOW
 1 | ESTU | THE WAR FOUNDATION | SUNNY | SUNNY1 | NONE
@@ -42,7 +42,7 @@ Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
 
 ## Multiplayer
 ### Survival-Novice
-Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
+Idx | File | Name | Sky (PC) | Sky (PSX) | Weather
 --- | ---- | ---- | ----------- | ------------ | -------
 0 | PLAY1 | PLAY PEN | TOY | SUNNY1 | NONE
 1 | PLAY2 | DUVET FUN | TOY | SUNNY1 | NONE
@@ -52,7 +52,7 @@ Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
 5 | CREEPY2 | GRAVEYARD SHIFT |  | NIGHT1 | NONE
 
 ### Survival-Expert / Death match
-Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
+Idx | File | Name | Sky (PC) | Sky (PSX) | Weather
 --- | ---- | ---- | ----------- | ------------ | -------
 0 | ICEFLOW | ICE-FLOW | COLDSKY | COLD1 | SNOW
 1 | ARCHI | YOU HILLOCK |  |  | NONE
@@ -66,7 +66,7 @@ Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
 9 | ISLAND | ISLAND HOPPER |  | SUNRISE1 | NONE
 
 ### Survival-Strategy
-Idx | File | Name | Skybox (PC) | Skybox (PSX) | Weather
+Idx | File | Name | Sky (PC) | Sky (PSX) | Weather
 --- | ---- | ---- | ----------- | ------------ | -------
 0 | BOOM | FRIENDLY FIRE |  |  | NONE
 1 | LECPROD | BRIDGE THE GAB | COLDSKY | COLD1 | SNOW
