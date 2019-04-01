@@ -2,7 +2,7 @@ Below is a list of different reviews from when the game was released and various
 
 Keep in mind I don't personally agree with many of these reviews either and I may even review the review in some cases.
 
-## IGN (7.4)
+## IGN (7.4/10)
 
 https://uk.ign.com/articles/2000/09/30/hogs-of-war
 
@@ -11,7 +11,17 @@ Relatively positive review, though seems to argue that the pigs are rather like 
 * 'While the game's fun for the first few levels, it becomes wearisome early on into the campaign.'
 * '[...] Hogs of War's environments are strikingly primitive.'
 
-## GameSpot (5.5)
+## GameRevolution (2/5)
+
+https://www.gamerevolution.com/review/34231-hogs-of-war-review
+
+## Eurogamer (?)
+
+https://www.eurogamer.net/articles/hogs_psx#comments
+
+Review score seems to have vanished, but seems like a pretty nice review.
+
+## GameSpot (5.5/10)
 
 https://www.gamespot.com/reviews/hogs-of-war-review/1900-2625110/
 
