@@ -1,5 +1,3 @@
-![](images/CAREER.png)
-
 # Singleplayer
 
 ### GRUNT
@@ -74,6 +72,9 @@
 ### LEGEND
 - Health: `200`
 - Loadout: `SWORD, 1 x HEAVY M-GUN, 1 x TRANQUILISER, 1 x CLUSTER GRANADE, 1 x POISON GAS, BAZOOKA, 1 x AIRBURST, 1 x TNT, 3 x JETPACK, 1 x SELF HEAL, SHOCKWAVE, 1 x SPECIAL OPS, 1 x AIRSTRIKE, 1 x F-RAIN AIRSTRIKE`
+
+   
+![](https://i.imgur.com/9GaRg7H.png)
 
 ***
 
