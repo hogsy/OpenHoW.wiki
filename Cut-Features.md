@@ -1,6 +1,46 @@
 Below are a list of features that were cut from the original game (and why if possible) 
 that we could incorporate following the initial release.
 
+## Rowing Boat
+
+### What?
+
+A water vehicle which was cut from the game early into development.
+
+### Why?
+
+No idea.
+
+## Plane
+
+### What?
+
+An air vehicle which was cut from the game late into development. Was pretty much replaced by the airship in the final game.
+
+### Why?
+
+No idea.
+
+## Destroyer
+
+### What?
+
+A water vehicle which was cut from the game early in development.
+
+### Why?
+
+No idea.
+
+## Gunboat
+
+### What?
+
+A water vehicle which was cut from the game early in development.
+
+### Why?
+
+No idea.
+
 ## Grappling Hook
 
 ### What?
@@ -11,13 +51,15 @@ Was apparently used as part of a zip-wire? Nothing more to say about it unfortun
 
 Not specified, must have been cut very early into development.
 
-## Piano Weapon
+## Piano
 
 ### What?
 
-Nothing much to say for certain, the ammo type is still partially implemented
-in the final game however it's functionality is missing. One would assume it was
-literally a piano that could be dropped onto other players.
+Nothing much to say for certain but it looks like the game was intended to feature a weaponised piano. 
+The ammo type is still partially implemented in the final game however it's 
+functionality is missing. 
+
+One would assume it was literally a piano that could be dropped onto other players.
 
 ### Why?
 
