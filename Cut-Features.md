@@ -1,0 +1,48 @@
+Below are a list of features that were cut from the game (and why if possible) that we could incorporate following the initial release.
+
+## Water Deformation
+
+### What?
+
+Any tiles that were of the Water type would wave up and down, 
+causing objects sitting upon the water to also move with the waves.
+
+### Why?
+
+Unsure, might have been deemed too expensive. Probably similar
+rationale relating to why the terrain deformation was cut.
+
+## Terrain Deformation
+
+## Wind
+
+### What?
+
+Wind direction would automatically be randomised on each turn (very similar to Worms) -
+things like particles and physics would be impacted by the direction
+of the wind.
+
+### Why?
+
+Unsure at this time.
+
+## MIDI Playback
+
+### What?
+
+Not much to say, looks like it didn't get very far.
+
+### Why?
+
+Not sure, probably went unused because it was deemed inferior to Red Book playback.
+
+## Echo/Reverb Effects
+
+### What?
+
+PSX provides this as a built-in feature and it was originally meant to be used in
+the game for outdoor areas.
+
+### Why?
+
+This was cut from the original game to save on SPU RAM so they could use more audio samples.
