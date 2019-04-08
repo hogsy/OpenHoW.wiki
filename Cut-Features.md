@@ -1,6 +1,28 @@
 Below are a list of features that were cut from the original game (and why if possible) 
 that we could incorporate following the initial release.
 
+## Grappling Hook
+
+### What?
+
+Was apparently used as part of a zip-wire? Nothing more to say about it unfortunately.
+
+### Why?
+
+Not specified, must have been cut very early into development.
+
+## Piano Weapon
+
+### What?
+
+Nothing much to say for certain, the ammo type is still partially implemented
+in the final game however it's functionality is missing. One would assume it was
+literally a piano that could be dropped onto other players.
+
+### Why?
+
+Not specified, though it sticks out compared to the rest of the weaponry in the game.
+
 ## Building
 
 ### What?
