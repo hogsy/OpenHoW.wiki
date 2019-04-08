@@ -46,7 +46,7 @@ rationale relating to why the terrain deformation was cut.
 
 ### What?
 
-Wind direction would automatically be randomised on each turn (very similar to Worms) -
+Wind direction and power would automatically be randomised on each turn (very similar to Worms) -
 things like particles and physics would be impacted by the direction
 of the wind.
 
