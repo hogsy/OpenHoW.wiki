@@ -1,4 +1,28 @@
-Below are a list of features that were cut from the game (and why if possible) that we could incorporate following the initial release.
+Below are a list of features that were cut from the original game (and why if possible) 
+that we could incorporate following the initial release.
+
+## Building
+
+### What?
+
+Yes, originally players could construct things within the level! Definitely
+an ambitious feature for the time which was sadly cut relatively late into
+development.
+
+### Why?
+
+## Plane/Airship Physical Simulation
+
+### What?
+
+It was intended at some stage that if an Airship or Plane were
+shot they would then physically fall out of the sky.
+
+### Why?
+
+While on paper it sounds like a cool idea, the implementation could
+have ended up being quite chaotic in execution but there isn't an
+explicit reason provided.
 
 ## Water Deformation
 
@@ -14,6 +38,10 @@ rationale relating to why the terrain deformation was cut.
 
 ## Terrain Deformation
 
+### What?
+
+### Why?
+
 ## Wind
 
 ### What?
@@ -21,6 +49,8 @@ rationale relating to why the terrain deformation was cut.
 Wind direction would automatically be randomised on each turn (very similar to Worms) -
 things like particles and physics would be impacted by the direction
 of the wind.
+
+**need to double check**
 
 ### Why?
 
