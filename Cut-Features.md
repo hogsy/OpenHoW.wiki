@@ -1,6 +1,30 @@
 Below are a list of features that were cut from the original game (and why if possible) 
 that we could incorporate following the initial release.
 
+## Repairable Buildings
+
+### What?
+
+One of the flags provided for objects can set whether or not that particular object may be repaired.
+
+### Why?
+
+No idea, was probably cut very early into development as very little remains.
+
+## Damaged Objects
+
+### What?
+
+Originally damaged objects could use an alternate appearance, likely if they had
+become damaged enough.
+
+This is the purpose of the second string under any of the map spawns.
+
+### Why?
+
+This would have likely required introducing a second set of models for a lot of existing models
+in the game to use for their damaged state, which would have meant using up more disc space and more RAM.
+
 ## Rowing Boat
 
 ### What?
