@@ -1,6 +1,18 @@
 Below are a list of features that were cut from the original game (and why if possible) 
 that we could incorporate following the initial release.
 
+## Kissing/Coercing Pigs
+
+### What?
+
+Very little of this remains but it appears at some point pigs could be kissed using the spy (?) class.
+
+If this was the case, the pig would be unavailable for the next turn.
+
+### Why?
+
+Not idea.
+
 ## Repairable Buildings
 
 ### What?
