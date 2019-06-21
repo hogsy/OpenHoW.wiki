@@ -13,6 +13,16 @@ If this was the case, the pig would be unavailable for the next turn.
 
 Not idea.
 
+## Fog
+
+### What?
+
+Pretty much the fog you see used in the final PC release - this was cut from the PSX version of the game.
+
+### Why?
+
+Probably either for performance reasons or because the development team ultimately decided it was unnecessary.
+
 ## Repairable Buildings
 
 ### What?
