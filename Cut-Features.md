@@ -25,7 +25,7 @@ Probably either for performance reasons or because the development team ultimate
 
 ### Status
 
-This has been introduced as of v0.4.0 and can be configured in real-time.
+This has been introduced as of v0.3.0 and can be configured in real-time.
 
 ## Repairable Buildings
 
@@ -190,3 +190,7 @@ the game for outdoor areas.
 ### Why?
 
 This was cut from the original game to save on SPU RAM so they could use more audio samples.
+
+### Status
+
+This was introduced for v0.3.0 and is used for any local sounds played within the world.
