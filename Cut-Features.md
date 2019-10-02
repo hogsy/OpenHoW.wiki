@@ -11,7 +11,7 @@ If this was the case, the pig would be unavailable for the next turn.
 
 ### Why?
 
-Not idea.
+No idea.
 
 ## Fog
 
