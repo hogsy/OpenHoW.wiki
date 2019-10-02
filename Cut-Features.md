@@ -23,6 +23,10 @@ Pretty much the fog you see used in the final PC release - this was cut from the
 
 Probably either for performance reasons or because the development team ultimately decided it was unnecessary.
 
+### Status
+
+This has been introduced as of v0.4.0 and can be configured in real-time.
+
 ## Repairable Buildings
 
 ### What?
